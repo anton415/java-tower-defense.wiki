@@ -25,4 +25,4 @@ The MVP favors readable rules, short feedback loops, and visible progress over c
 - [Development roadmap](Development-Roadmap)
 - [Definition of Done](Definition-of-Done)
 
-Planning and implementation work is tracked in the repository's [`MVP` milestone](https://github.com/anton415/java-tower-defense/milestones).
+Planning and implementation work is tracked in the repository's [`MVP` milestone](https://github.com/anton415/java-tower-defense/milestone/1).
